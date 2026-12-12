@@ -1,0 +1,1 @@
+https://www.figma.com/proto/C2tdiuvNv3isPTezh3y5vs/IAM-Permissions-Explorer-%E2%80%93-Smart-Least-Privilege-Workflow?node-id=2-318&p=f&t=BZ44BgE1uMoMv1fX-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A2
